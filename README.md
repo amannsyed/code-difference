@@ -13,7 +13,7 @@ Code Difference is a comprehensive application designed to help developers visua
 - 🎨 **Syntax Highlighting** - Beautiful code highlighting for all major programming languages
 - ⚡ **Fast Performance** - Instantly compare large files and codebases
 - 🔎 **Advanced Search** - Find specific changes quickly and efficiently
-- 🚀 **Modern Tech Stack** - Built with TypeScript and modern web technologies
+- 🚀 **Modern Tech Stack** - Built with React, TypeScript, and Vite
 
 ## Prerequisites
 
@@ -41,30 +41,38 @@ Start the development server:
 npm run dev
 ```
 
-The application will be available at `http://localhost:3000` (or another port if 3000 is in use).
+The application will be available at `http://localhost:5173` (or another port if 5173 is in use).
 
 ## Building for Production
 
 Create an optimized production build:
 ```bash
 npm run build
-npm run start
+```
+
+Preview the production build locally:
+```bash
+npm run preview
 ```
 
 ## Deployment
 
-This application can be deployed to various platforms:
+This project is configured for deployment to **GitHub Pages**:
 
-- **Vercel** (Recommended for Next.js apps)
-- **Netlify**
-- **AWS**
-- **Google Cloud Platform**
-- **Docker containerization**
+```bash
+npm run deploy
+```
+
+This will build the project and publish the `dist` folder to the `gh-pages` branch automatically.
+
+Alternatively, the app can be deployed to other static hosting platforms such as **Netlify** or **Cloudflare Pages**.
 
 ## Project Structure
 
+- **React 19** - UI component library
 - **TypeScript** - Type-safe, maintainable codebase
-- **Modern Web Technologies** - Latest frameworks and tools
+- **Vite** - Fast build tooling and dev server
+- **Google GenAI** - AI-powered code analysis features
 
 ## Contributing
 
@@ -80,4 +88,4 @@ For issues, questions, or suggestions, please open an issue on GitHub.
 
 ---
 
-Built with ❤️ using TypeScript and modern web technologies
+Built with ❤️ using React, TypeScript, and Vite
