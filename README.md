@@ -1,27 +1,34 @@
 # Code Difference
 
-A powerful tool for comparing and analyzing code differences between files, commits, or branches. Quickly identify changes, review modifications, and understand code evolution.
+A fast, browser-based code comparison tool for inspecting differences between two code snippets side by side. Paste original and updated code, review line-level changes, and understand edits more clearly without setting up a local diff workflow.
 
-## Overview
-
-Code Difference is a comprehensive application designed to help developers visualize and analyze code changes. Compare code versions, track modifications, and understand the differences between your code iterations with an intuitive interface.
+---
 
 ## Features
 
-- 🔍 **Side-by-Side Comparison** - View code differences in a clear, easy-to-read format
-- 📊 **Detailed Analysis** - Get comprehensive insights about changes and modifications
-- 🎨 **Syntax Highlighting** - Beautiful code highlighting for all major programming languages
-- ⚡ **Fast Performance** - Instantly compare large files and codebases
-- 🔎 **Advanced Search** - Find specific changes quickly and efficiently
-- 🚀 **Modern Tech Stack** - Built with React, TypeScript, and Vite
+- **Side-by-side diff view** for comparing two versions of code
+- **Line-level change highlighting** to make additions, removals, and edits easy to scan
+- **Syntax-friendly display** for common programming languages
+- **Large snippet support** with responsive performance
+- **Clean developer workflow** for reviewing refactors, debugging changes, or preparing code reviews
+- **Modern frontend stack** built with React 19, TypeScript, and Vite
 
-## Prerequisites
+---
 
-Before you begin, ensure you have the following installed:
-- **Node.js** (v16 or higher recommended)
-- **npm** (comes with Node.js)
+## Tech Stack
 
-## Installation
+| Technology | Purpose |
+|---|---|
+| React 19 | UI framework |
+| TypeScript | Type safety |
+| Vite | Build tool and dev server |
+| Google GenAI | AI-assisted code analysis features |
+
+---
+
+## Run Locally
+
+**Prerequisites:** Node.js (v18+) and npm
 
 1. Clone the repository:
    ```bash
@@ -34,58 +41,45 @@ Before you begin, ensure you have the following installed:
    npm install
    ```
 
-## Running Locally
+3. Start the development server:
+   ```bash
+   npm run dev
+   ```
 
-Start the development server:
-```bash
-npm run dev
-```
+The app will be available at `http://localhost:5173`.
 
-The application will be available at `http://localhost:5173` (or another port if 5173 is in use).
+---
 
-## Building for Production
+## Build for Production
 
-Create an optimized production build:
 ```bash
 npm run build
-```
-
-Preview the production build locally:
-```bash
 npm run preview
 ```
 
+---
+
 ## Deployment
 
-This project is configured for deployment to **GitHub Pages**:
+This project is configured for deployment to **GitHub Pages**.
 
 ```bash
 npm run deploy
 ```
 
-This will build the project and publish the `dist` folder to the `gh-pages` branch automatically.
-
-Alternatively, the app can be deployed to other static hosting platforms such as **Netlify** or **Cloudflare Pages**.
-
-## Project Structure
-
-- **React 19** - UI component library
-- **TypeScript** - Type-safe, maintainable codebase
-- **Vite** - Fast build tooling and dev server
-- **Google GenAI** - AI-powered code analysis features
-
-## Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## Support
-
-For issues, questions, or suggestions, please open an issue on GitHub.
+This builds the app and publishes the `dist/` directory to the `gh-pages` branch.
 
 ---
 
-Built with ❤️ using React, TypeScript, and Vite
+## Use Cases
+
+- Compare a function before and after refactoring
+- Review generated code against hand-written code
+- Inspect patch candidates before opening a PR
+- Share visual diffs quickly without relying on local git tooling
+
+---
+
+## License
+
+MIT
